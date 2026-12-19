@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosa Moradzadeh — Senior UI/UX Designer</title>
+<meta name="description" content="Rosa Moradzadeh, a senior UI/UX designer in Tehran. Explore customer portals, B2B workflows and responsive websites, including Sepand Khodro and Selino.">
+<meta name="theme-color" content="#f6f5f2">
+<link rel="icon" href="flower.svg" type="image/svg+xml">
+<link rel="preload" href="jakarta.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5 5M7 10.5h7M10.5 7v7"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15.5 5V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h.5"/></symbol>
+<symbol id="star" viewBox="0 0 17 17"><path fill="currentColor" stroke="none" d="M8 0h1v4h1v2h1v1h2v1h4v1h-4v1h-2v1h-1v2H9v4H8v-4H7v-2H6v-1H4V9H0V8h4V7h2V6h1V4h1Z"/></symbol>
+</svg>
+<a class="skip" href="#work">Skip to work</a>
+<div class="shell">
+<header class="mast">
+ <a href="#top" class="brand"><img src="flower.svg" width="34" height="34" alt="">Rosa Moradzadeh</a>
+ <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <a href="Rosa-Moradzadeh-Resume.pdf" download class="btn resume">Résumé <svg aria-hidden="true"><use href="#download"/></svg></a>
+</header>
+<main id="home">
+ <section class="hero" aria-label="Introduction">
+  <div class="intro panel">
+   <span class="available"><i></i>Open to work</span>
+   <h1>Hi, I’m Rosa!<span class="bloom" aria-hidden="true"><img src="flower.svg" width="48" height="56" alt=""><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><br><span class="role">Senior UI/UX <span class="mark">Designer<svg viewBox="0 0 324 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16Q138 -4 319 10" stroke="#C9B6F4" stroke-width="8" stroke-linecap="round"/></svg></span></span></h1>
+   <p>I design websites and dashboards that make complex tasks easier, from financing a car to managing orders.</p>
+   <div class="actions">
+    <a class="btn dark" href="#work"><svg aria-hidden="true"><use href="#grid"/></svg>View work</a>
+    <a class="btn outline" href="#contact"><svg aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+   </div>
+  </div>
+  <div class="portrait panel"><img src="media/prosa.webp" srcset="media/prosa.webp 1x, media/rosa.webp 2x" fetchpriority="high" width="620" height="620" alt="Pixel art portrait of Rosa with a laptop and a coffee cup"><span aria-hidden="true" class="glint"><svg><use href="#star"/></svg></span><span class="glint second" aria-hidden="true"><svg><use href="#star"/></svg></span></div>
+ </section>
+ <section id="work">
+  <div class="section-head"><h2>Selected work</h2>
+   <div class="filters" role="group" aria-label="Filter work">
+    <button data-filter="all" aria-pressed="true">All <span>13</span></button>
+    <button data-filter="product" aria-pressed="false">Products</button>
+    <button data-filter="web" aria-pressed="false">Websites</button>
+   </div>
+  </div>
+  <p class="sr" id="count" aria-live="polite"></p>
+  <div id="projects"></div>
+  <noscript>Enable JavaScript to browse the thirteen project galleries, or download my résumé above.</noscript>
+ </section>
+ <section id="about">
+  <div class="section-head"><h2>About me</h2></div>
+  <div class="bio">
+   <article class="panel curiosity">
+    <div class="pixel" aria-hidden="true"><svg viewBox="0 0 15 13"><path d="M2 0h4v1h1v1h1V1h1V0h4v1h1v1h1v4h-1v1h-1v1h-1v1h-1v1h-1v1H9v1H8v1H7v-1H6v-1H5v-1H4V9H3V8H2V7H1V6H0V2h1V1h1z" fill="#9d80cf"/></svg></div>
+    <h3>Curious by nature.</h3>
+    <p>I’m a UI/UX designer based in Tehran. I like getting into the details of a workflow. What does a buyer need to know before committing to a payment? What should a seller see first each morning?</p>
+    <p>I bring those questions into my work, from the first client conversation to the final check with developers. I use AI throughout my process to explore ideas, try out alternatives and refine visual details.</p>
+    <a class="btn outline" href="Rosa-Moradzadeh-Resume.pdf" download>Download résumé<svg aria-hidden="true"><use href="#download"/></svg></a>
+   </article>
+   <div class="panel experience">
+    <h3>Experience</h3>
+    <div class="job"><div><img class="websima" src="websima.svg" width="114" height="32" alt="Websima"><small>UI/UX Designer</small></div><time>Dec 2025 – Present</time></div>
+    <div class="job"><div><strong>SparkCode &amp; Herra</strong><small>UI/UX Designer</small></div><time>Apr 2024 – Mar 2025</time></div>
+    <div class="job"><div><strong>Freelance</strong><small>UI/UX Designer</small></div><time>Jan 2022 – Present</time></div>
+    <h4>Design toolkit</h4>
+    <div class="pills"><span>Figma</span><span>Prototyping</span><span>Design systems</span><span>Responsive UI</span><span>Product discovery</span><span>Photoshop</span></div>
+   </div>
+  </div>
+  <div class="training panel">
+   <h3>Education &amp; training</h3>
+   <div class="courses">
+    <a href="https://amanjacademy.com/" target="_blank" rel="noopener noreferrer">
+     <span class="course-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></span>
+     <span><strong>Product Discovery</strong><small>Amanj Academy</small></span>
+    </a>
+    <a href="https://theehsanez.com/" target="_blank" rel="noopener noreferrer">
+     <span class="course-symbol"><svg aria-hidden="true"><use href="#grid"/></svg></span>
+     <span><strong>User Interface Design</strong><small>Ehsan Ezzati</small></span>
+    </a>
+   </div>
+  </div>
+ </section>
+</main>
+<main id="detail" hidden></main>
+<footer id="contact">
+ <div class="panel contact"><div><span class="available"><i></i>Open to work</span>
+ <h2>Let’s talk.</h2></div>
+ <div class="address">
+ <div class="email"><a href="mailto:rosamrdzde@gmail.com">rosamrdzde@gmail.com</a><button type="button" class="round copy" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy"/></svg></button></div>
+ <div class="channels"><a href="tel:+989363268044">+98 936 326 8044</a><a href="https://www.linkedin.com/in/rosa-moradzadeh" rel="noopener" target="_blank">LinkedIn</a></div>
+ </div></div>
+ <div class="end"><span>© 2026 Rosa Moradzadeh</span><a href="#top">Back to top</a></div>
+</footer>
+</div>
+<dialog id="viewer" aria-labelledby="picture-title">
+ <div class="toolbar">
+  <button class="round" data-act="close" aria-label="Close image" autofocus><svg><use href="#close"/></svg></button>
+  <div class="viewer-label"><strong id="picture-title"></strong><small id="progress" aria-live="polite"></small></div>
+  <div class="zoom-tools">
+  <button data-act="out" class="round" aria-label="Zoom out">−</button>
+  <button data-act="fit" title="Reset zoom" aria-label="Reset to fit width">Fit</button>
+  <button data-act="in" class="round" aria-label="Zoom in">+</button>
+  </div>
+  <div class="steppers">
+  <button data-act="prev" aria-label="Previous image" class="round"><svg><use href="#prev"/></svg></button>
+  <button data-act="next" aria-label="Next image" class="round"><svg><use href="#next"/></svg></button>
+  </div>
+ </div>
+ <div class="scroll-view" tabindex="0" role="region" aria-label="Scrollable image"><div class="full-image"></div></div>
+</dialog>
+<div id="toast" role="status"></div>
+</body></html>
